@@ -1066,5 +1066,157 @@ document.querySelectorAll('.lang button[data-lang]').forEach(b=>b.addEventListen
 const go=()=>{const c=document.querySelector('.lang button[aria-pressed=true]');tr(c?c.dataset.lang:'ru')};go();setTimeout(go,80);
 }
 </script>
+<style>
+/* v7: тексты, примеры сайтов */
+.ba-item:nth-child(n+2){display:none}.ba-grid{grid-template-columns:minmax(0,1fr)!important;max-width:860px;margin-inline:auto}
+.v7g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.v7c{background:var(--soft);border-radius:26px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.v7c h3{font-size:19px}.v7c p{margin:0;color:var(--mute);font-size:15.5px}
+.v7a{background:transparent;border:2px solid var(--line)}
+.v7tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 16px}
+.v7tabs button{min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Manrope,sans-serif;cursor:pointer}
+.v7tabs button[aria-selected=true]{background:var(--ink);color:var(--inv);border-color:var(--ink)}
+.v7win{border:2px solid var(--line);border-radius:22px;overflow:hidden;background:#fff}
+.v7bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--soft);border-bottom:1px solid var(--line)}
+.v7bar i{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.v7url{margin-left:10px;font:600 13px Manrope,sans-serif;color:var(--mute);background:var(--bg);padding:4px 12px;border-radius:999px}
+.v7f{display:block;width:100%;height:600px;border:0;background:#fff}
+.v7cap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px}
+.v7cap p{margin:0;color:var(--mute)}.v7btns{display:flex;gap:10px;flex-wrap:wrap}
+.v7dlg{border:0;padding:0;width:100vw;height:100vh;max-width:none;max-height:none;margin:0;background:#fff}
+.v7dlg::backdrop{background:rgba(0,0,0,.6)}.v7dlg iframe{width:100%;height:100%;border:0;display:block}
+.v7x{position:fixed;top:12px;right:12px;z-index:2;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#0C0C0C;color:#fff;font:800 14px Manrope,sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(max-width:900px){.v7g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.v7g{grid-template-columns:minmax(0,1fr)}.v7f{height:520px}.v7btns,.v7btns .btn{width:100%}}
+</style>
+<template id="v7-sec"><section class="band" id="what"><div class="wrap"><h2 data-v7="w_t">Что я делаю</h2><p class="lead" data-v7="w_l">Помогаю бизнесу и блогерам выглядеть так, чтобы им писали и у них покупали. Всё делаю сам — от идеи до готового файла или сайта.</p>
+<div class="v7g"><article class="v7c"><h3 data-v7="w1t">Обложки для видео</h3><p data-v7="w1">Яркие превью для YouTube, TikTok и Reels. С первого взгляда понятно, о чём ролик.</p></article><article class="v7c"><h3 data-v7="w2t">Фото для объявлений</h3><p data-v7="w2">Чищу фон и ставлю цену и размер прямо на фото. Товар выделяется в ленте OLX, Шафы и Prom.</p></article><article class="v7c"><h3 data-v7="w3t">Баннеры</h3><p data-v7="w3">Шапки для каналов и магазинов, реклама и акции под любой размер.</p></article><article class="v7c"><h3 data-v7="w4t">Сайты</h3><p data-v7="w4">Простые и понятные сайты для кафе, салонов и магазинов: с ценами, записью и заявками в Telegram.</p></article></div></div></section>
+<section class="band" id="sites"><div class="wrap"><h2 data-v7="s_t">Примеры сайтов</h2><p class="lead" data-v7="s_l">Нажми на вкладку и полистай сайт прямо здесь. Кнопки работают, заведения придуманы для примера.</p>
+<div class="v7tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-d="cafe" data-v7="s1">Кафе</button><button type="button" role="tab" aria-selected="false" data-d="barber" data-v7="s2">Барбершоп</button><button type="button" role="tab" aria-selected="false" data-d="dental" data-v7="s3">Стоматология</button></div>
+<div class="v7win"><div class="v7bar"><i></i><i></i><i></i><span class="v7url">lypa-cafe.com.ua</span></div><iframe class="v7f" title="Пример сайта" loading="lazy"></iframe></div>
+<div class="v7cap"><p class="v7c1" data-v7="c1">Меню с вкладками и ценами, бронирование столика.</p><div class="v7btns"><button type="button" class="btn ghost v7full" data-v7="s_f">Открыть на весь экран</button><a class="btn solid" href="#order" data-pick="site" data-v7="s_o">Хочу такой сайт</a></div></div></div></section>
+<section class="band" id="about"><div class="wrap"><h2 data-v7="a_t">Почему со мной удобно</h2><p class="lead" data-v7="a_l">Меня зовут Никита, я дизайнер из Самара. Работаю сам, без посредников — поэтому быстро, честно по цене и всегда на связи.</p>
+<div class="v7g"><article class="v7c v7a"><h3 data-v7="a1t">Отвечаю в течение часа</h3><p data-v7="a1">В Telegram или по телефону — без ботов и автоответчиков.</p></article><article class="v7c v7a"><h3 data-v7="a2t">Цена — до начала работы</h3><p data-v7="a2">Называю стоимость сразу, никаких доплат в конце.</p></article><article class="v7c v7a"><h3 data-v7="a3t">Правки бесплатно</h3><p data-v7="a3">Дорабатываю, пока результат не понравится, в рамках задачи.</p></article><article class="v7c v7a"><h3 data-v7="a4t">Можно встретиться лично</h3><p data-v7="a4">Для сайтов приезжаю, показываю примеры и обсуждаем всё на месте.</p></article></div></div></section></template>
+<template id="v7-cafe"><!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Кав'ярня «Липа»</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 Georgia,'Times New Roman',serif;background:#FBF6EE;color:#2B1D14}
+a{color:inherit}.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.demo{background:#2B1D14;color:#FBF6EE;font:600 12px system-ui,sans-serif;text-align:center;padding:6px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;font-family:system-ui,sans-serif}
+.logo{font:700 26px Georgia,serif;letter-spacing:.02em}.logo span{color:#B5562E}
+nav .links{display:flex;gap:18px;font-size:15px}nav .links a{text-decoration:none}
+.btn{display:inline-block;background:#B5562E;color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font:700 15px system-ui,sans-serif;border:0;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:30px 0 56px}
+.hero h1{font-size:clamp(36px,6vw,62px);line-height:1.02;margin:0 0 16px;font-weight:700}
+.hero p{font-size:19px;color:#6B5444;margin:0 0 26px}
+.cup{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 46%,#6B3A21 0 30%,#F3E4CF 31% 40%,#E9D3B4 41% 62%,transparent 63%),#E9D3B4;position:relative}
+.cup:after{content:"";position:absolute;inset:34% 30% 46% 34%;border:3px solid #F3E4CF;border-radius:50% 50% 40% 60%;transform:rotate(-20deg);opacity:.8}
+section{padding:48px 0}h2{font-size:34px;margin:0 0 22px}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 40px}
+.item{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #D9C3A5;padding:10px 0}
+.item b{font-weight:700}.item small{display:block;color:#8A7060;font-family:system-ui,sans-serif;font-size:13px}.item span{font:700 17px system-ui,sans-serif;white-space:nowrap}
+.tabs{display:flex;gap:8px;margin-bottom:18px;font-family:system-ui,sans-serif;flex-wrap:wrap}.tabs button{border:2px solid #2B1D14;background:none;border-radius:999px;padding:7px 16px;font:700 14px system-ui;cursor:pointer;color:#2B1D14}.tabs button.on{background:#2B1D14;color:#FBF6EE}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border-radius:22px;padding:22px}
+.card h3{margin:0 0 6px;font-size:20px}.card p{margin:0;color:#6B5444;font-family:system-ui,sans-serif;font-size:15px}
+.book{background:#2B1D14;color:#FBF6EE;border-radius:28px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.book input,.book select{width:100%;padding:12px 14px;border-radius:12px;border:0;font:15px system-ui;margin-bottom:10px}
+.ok{display:none;margin-top:10px;font:700 15px system-ui;color:#F2C9A0}
+footer{padding:30px 0 40px;font-family:system-ui,sans-serif;font-size:14px;color:#8A7060}
+@media(max-width:720px){.hero,.book{grid-template-columns:1fr}.menu,.cards{grid-template-columns:1fr}nav .links{display:none}.cup{max-width:240px;margin:0 auto}}
+</style></head><body>
+<div class="demo">Приклад сайту від CoverCraft · заклад вигаданий</div>
+<div class="w"><nav><div class="logo">Ли<span>па</span></div><div class="links"><a href="#menu">Меню</a><a href="#about">Про нас</a><a href="#book">Бронювання</a></div><a class="btn" href="#book">Забронювати</a></nav>
+<div class="hero"><div><h1>Кава, сніданки й десерти в центрі міста</h1><p>Варимо каву на зернах місцевої обсмажки, печемо круасани щоранку. Працюємо щодня з 8:00 до 22:00.</p><a class="btn" href="#menu">Подивитися меню</a></div><div class="cup" aria-hidden="true"></div></div></div>
+<section id="menu"><div class="w"><h2>Меню</h2><div class="tabs"><button class="on" data-t="c">Кава</button><button data-t="b">Сніданки</button><button data-t="d">Десерти</button></div>
+<div class="menu" data-p="c"><div class="item"><div><b>Еспресо</b><small>30 мл</small></div><span>45 грн</span></div><div class="item"><div><b>Капучино</b><small>250 мл</small></div><span>65 грн</span></div><div class="item"><div><b>Флет вайт</b><small>200 мл</small></div><span>70 грн</span></div><div class="item"><div><b>Раф лавандовий</b><small>300 мл</small></div><span>85 грн</span></div></div>
+<div class="menu" data-p="b" hidden><div class="item"><div><b>Сирники зі сметаною</b><small>3 шт., ягідний соус</small></div><span>140 грн</span></div><div class="item"><div><b>Омлет з беконом</b><small>тост, салат</small></div><span>155 грн</span></div><div class="item"><div><b>Гранола</b><small>йогурт, мед, фрукти</small></div><span>120 грн</span></div><div class="item"><div><b>Круасан з лососем</b><small>крем-сир, рукола</small></div><span>175 грн</span></div></div>
+<div class="menu" data-p="d" hidden><div class="item"><div><b>Чізкейк Нью-Йорк</b><small>шматочок</small></div><span>110 грн</span></div><div class="item"><div><b>Наполеон</b><small>за рецептом бабусі</small></div><span>95 грн</span></div><div class="item"><div><b>Еклер</b><small>ваніль або шоколад</small></div><span>60 грн</span></div><div class="item"><div><b>Торт на замовлення</b><small>від 1 кг, за 2 дні</small></div><span>від 650 грн</span></div></div></div></section>
+<section id="about"><div class="w"><h2>Чому до нас повертаються</h2><div class="cards"><div class="card"><h3>Свіжа випічка</h3><p>Печемо щоранку, нічого не розморожуємо.</p></div><div class="card"><h3>Затишна веранда</h3><p>Літом п'ємо каву надворі, взимку — пледи й глінтвейн.</p></div><div class="card"><h3>Свята під ключ</h3><p>Дні народження й посиденьки до 30 гостей.</p></div></div></div></section>
+<section id="book"><div class="w"><div class="book"><div><h2>Забронюйте столик</h2><p>Залиште заявку — адміністратор підтвердить бронь протягом 15 хвилин.</p><p>📍 вул. Затишна, 12 · ☎ 0XX XXX XX XX</p></div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'"><input placeholder="Ваше ім'я" required><input placeholder="Телефон" required><select><option>Сьогодні</option><option>Завтра</option><option>Інша дата</option></select><select><option>2 гостя</option><option>4 гостя</option><option>6+ гостей</option></select><button class="btn">Надіслати заявку</button><div class="ok">Дякуємо! Це демо — заявка нікуди не відправляється.</div></form></div></div></section>
+<footer><div class="w">© Кав'ярня «Липа» · щодня 8:00–22:00 · <a href="#menu">Меню</a></div></footer>
+<script>document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('[data-p]').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t)})</script>
+</body></html>
+</template><template id="v7-barber"><!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Барбершоп «Бритва»</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111;color:#EDEDED;font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.w{max-width:1040px;margin:0 auto;padding:0 20px}.g{color:#D4A64A}
+.demo{background:#D4A64A;color:#111;font:700 12px system-ui;text-align:center;padding:6px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}.logo{font:900 24px/1 system-ui;letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-block;background:#D4A64A;color:#111;text-decoration:none;padding:13px 24px;border-radius:6px;font-weight:800;border:0;cursor:pointer;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.hero{padding:56px 0 64px;border-bottom:1px solid #2A2A2A;background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(212,166,74,.05) 22px 24px)}
+.hero h1{font-size:clamp(40px,7vw,78px);line-height:.95;margin:0 0 18px;text-transform:uppercase;letter-spacing:-.01em}
+.hero p{max-width:520px;color:#A8A8A8;font-size:18px;margin:0 0 28px}
+.stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}.stats b{display:block;font-size:28px;color:#D4A64A}.stats span{color:#A8A8A8;font-size:14px}
+section{padding:54px 0}h2{font-size:32px;margin:0 0 24px;text-transform:uppercase;letter-spacing:.04em}
+.price{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}.row{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid #2A2A2A;gap:12px}.row small{display:block;color:#888;font-size:13px}.row span{font-weight:800;color:#D4A64A;white-space:nowrap}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.m{background:#1B1B1B;border-radius:14px;padding:20px;text-align:center}
+.av{width:86px;height:86px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font:900 30px system-ui;color:#111;background:#D4A64A}
+.m p{margin:4px 0 0;color:#999;font-size:14px}
+.slots{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 20px}.slots button{background:#1B1B1B;color:#EDEDED;border:1px solid #333;border-radius:8px;padding:10px 16px;font:700 15px system-ui;cursor:pointer}.slots button.on{background:#D4A64A;color:#111;border-color:#D4A64A}
+.ok{display:none;margin-top:12px;color:#D4A64A;font-weight:700}
+footer{padding:30px 0 40px;color:#777;font-size:14px;border-top:1px solid #2A2A2A}
+@media(max-width:720px){.price,.team{grid-template-columns:1fr}}
+</style></head><body>
+<div class="demo">Приклад сайту від CoverCraft · заклад вигаданий</div>
+<div class="hero"><div class="w"><nav><div class="logo">Брит<span class="g">ва</span></div><a class="btn" href="#book">Записатися</a></nav>
+<h1>Чоловічі стрижки <span class="g">без поспіху</span></h1><p>Стрижка, борода й гоління небезпечною бритвою. Запис онлайн за 30 секунд, кава — за наш рахунок.</p><a class="btn" href="#book">Обрати час</a>
+<div class="stats"><div><b>7 років</b><span>працюємо в місті</span></div><div><b>4.9 ★</b><span>середня оцінка</span></div><div><b>3 майстри</b><span>з досвідом від 5 років</span></div></div></div></div>
+<section><div class="w"><h2>Послуги й ціни</h2><div class="price"><div class="row"><div>Чоловіча стрижка<small>мийка, укладка</small></div><span>450 грн</span></div><div class="row"><div>Стрижка + борода<small>моделювання, гарячий рушник</small></div><span>700 грн</span></div><div class="row"><div>Гоління бритвою<small>класичне, з компресами</small></div><span>400 грн</span></div><div class="row"><div>Дитяча стрижка<small>до 12 років</small></div><span>300 грн</span></div><div class="row"><div>Камуфляж сивини<small>30 хв</small></div><span>350 грн</span></div><div class="row"><div>Батько + син<small>дві стрижки</small></div><span>650 грн</span></div></div></div></section>
+<section><div class="w"><h2>Майстри</h2><div class="team"><div class="m"><div class="av">О</div><b>Олег</b><p>фейди, класика</p></div><div class="m"><div class="av">Д</div><b>Денис</b><p>борода, гоління</p></div><div class="m"><div class="av">А</div><b>Артем</b><p>довге волосся</p></div></div></div></section>
+<section id="book"><div class="w"><h2>Онлайн-запис</h2><p style="color:#A8A8A8;margin:0">Оберіть вільний час на завтра:</p><div class="slots"><button>10:00</button><button>11:30</button><button>13:00</button><button>15:30</button><button>17:00</button><button>18:30</button></div><button class="btn" onclick="document.querySelector('.ok').style.display='block'">Підтвердити запис</button><div class="ok">Готово! Це демо — запис нікуди не відправляється.</div></div></section>
+<footer><div class="w">© Барбершоп «Бритва» · щодня 9:00–20:00 · вул. Ковальська, 7</div></footer>
+<script>document.querySelectorAll('.slots button').forEach(b=>b.onclick=()=>document.querySelectorAll('.slots button').forEach(x=>x.classList.toggle('on',x===b)))</script>
+</body></html>
+</template><template id="v7-dental"><!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Стоматологія «Посмішка»</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#14233A;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.demo{background:#1E6FD9;color:#fff;font:700 12px system-ui;text-align:center;padding:6px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.logo{font:800 22px system-ui;display:flex;align-items:center;gap:8px}.logo i{width:30px;height:30px;border-radius:9px;background:#1E6FD9;display:inline-block;position:relative}.logo i:after{content:"";position:absolute;inset:8px 7px 9px;border-radius:40% 40% 30% 30%;background:#fff}
+.btn{display:inline-block;background:#1E6FD9;color:#fff;text-decoration:none;padding:13px 22px;border-radius:12px;font-weight:700;border:0;cursor:pointer;font-size:15px}.btn.l{background:#EAF2FD;color:#1E6FD9}
+.hero{background:linear-gradient(180deg,#EAF2FD,#fff);padding:10px 0 56px}.hg{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;margin-top:24px}
+.hero h1{font-size:clamp(34px,5.6vw,56px);line-height:1.05;margin:0 0 16px}.hero p{font-size:18px;color:#4A5A72;margin:0 0 24px}
+.badge{background:#fff;border-radius:20px;padding:22px;box-shadow:0 20px 50px rgba(30,111,217,.15)}.badge b{font-size:34px;color:#1E6FD9;display:block}.badge p{margin:0 0 14px;color:#4A5A72;font-size:15px}
+section{padding:50px 0}h2{font-size:32px;margin:0 0 22px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.s{border:1.5px solid #DCE6F3;border-radius:18px;padding:20px}.s h3{margin:0 0 4px;font-size:18px}.s p{margin:0 0 10px;color:#5B6B82;font-size:14.5px}.s span{font-weight:800;color:#1E6FD9}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:n}.st{background:#F5F8FC;border-radius:18px;padding:20px}.st:before{counter-increment:n;content:counter(n);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#1E6FD9;color:#fff;font-weight:800;margin-bottom:10px}
+details{border-bottom:1px solid #DCE6F3;padding:14px 0}summary{font-weight:700;cursor:pointer}details p{color:#5B6B82;margin:8px 0 0}
+.form{background:#14233A;color:#fff;border-radius:24px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:20px}.form input,.form select{width:100%;padding:12px;border-radius:10px;border:0;font:15px system-ui;margin-bottom:10px}
+.ok{display:none;margin-top:8px;font-weight:700;color:#8DBBF5}
+footer{padding:28px 0 40px;color:#7A889C;font-size:14px}
+@media(max-width:720px){.hg,.form{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr}}
+</style></head><body>
+<div class="demo">Приклад сайту від CoverCraft · клініка вигадана</div>
+<div class="hero"><div class="w"><nav><div class="logo"><i></i>Посмішка</div><a class="btn" href="#form">Записатися</a></nav>
+<div class="hg"><div><h1>Лікуємо зуби без болю і страху</h1><p>Сучасна стоматологія для дорослих і дітей. Безкоштовна консультація та план лікування з цінами одразу.</p><a class="btn" href="#form">Безкоштовна консультація</a> <a class="btn l" href="#svc">Ціни</a></div>
+<div class="badge"><p>Перша консультація</p><b>0 грн</b><p>Огляд, знімок і план лікування — за 30 хвилин.</p><a class="btn" href="#form" style="width:100%;text-align:center">Обрати час</a></div></div></div></div>
+<section id="svc"><div class="w"><h2>Послуги й ціни</h2><div class="svc"><div class="s"><h3>Професійна чистка</h3><p>Ультразвук + Air Flow</p><span>від 1 200 грн</span></div><div class="s"><h3>Лікування карієсу</h3><p>Пломба світлової полімеризації</p><span>від 1 100 грн</span></div><div class="s"><h3>Відбілювання</h3><p>За один візит</p><span>від 4 500 грн</span></div><div class="s"><h3>Імплантація</h3><p>Імплант під ключ</p><span>від 18 000 грн</span></div><div class="s"><h3>Дитяча стоматологія</h3><p>Гра замість страху</p><span>від 600 грн</span></div><div class="s"><h3>Брекети</h3><p>Металеві й керамічні</p><span>від 16 000 грн</span></div></div></div></section>
+<section><div class="w"><h2>Як ми працюємо</h2><div class="steps"><div class="st"><b>Консультація</b><p>Оглядаємо, робимо знімок, пояснюємо простими словами.</p></div><div class="st"><b>План і ціна</b><p>Одразу називаємо вартість — без сюрпризів у кінці.</p></div><div class="st"><b>Лікування</b><p>Сучасна анестезія, працюємо акуратно й без поспіху.</p></div></div></div></section>
+<section><div class="w"><h2>Часті питання</h2><details><summary>Чи буде боляче?</summary><p>Ні. Використовуємо сучасну анестезію, а для дітей — гелеву перед уколом.</p></details><details><summary>Чи можна оплатити частинами?</summary><p>Так, дорогі роботи можна розбити на кілька платежів без переплат.</p></details><details><summary>Чи приймаєте з дітьми?</summary><p>Так, приймаємо дітей від 3 років.</p></details></div></section>
+<section id="form"><div class="w"><div class="form"><div><h2>Запис на прийом</h2><p>Адміністратор передзвонить протягом 10 хвилин у робочий час.</p><p>📍 вул. Сонячна, 3 · пн–сб 9:00–19:00</p></div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'"><input placeholder="Ім'я" required><input placeholder="Телефон" required><select><option>Консультація</option><option>Чистка</option><option>Лікування</option><option>Інше</option></select><button class="btn" style="width:100%">Записатися</button><div class="ok">Дякуємо! Це демо — заявка нікуди не відправляється.</div></form></div></div></section>
+<footer><div class="w">© Стоматологія «Посмішка» · демо-сайт</div></footer>
+</body></html>
+</template>
+<script>
+{
+const T={"ru": {"w_t": "Что я делаю", "w_l": "Помогаю бизнесу и блогерам выглядеть так, чтобы им писали и у них покупали. Всё делаю сам — от идеи до готового файла или сайта.", "w1t": "Обложки для видео", "w1": "Яркие превью для YouTube, TikTok и Reels. С первого взгляда понятно, о чём ролик.", "w2t": "Фото для объявлений", "w2": "Чищу фон и ставлю цену и размер прямо на фото. Товар выделяется в ленте OLX, Шафы и Prom.", "w3t": "Баннеры", "w3": "Шапки для каналов и магазинов, реклама и акции под любой размер.", "w4t": "Сайты", "w4": "Простые и понятные сайты для кафе, салонов и магазинов: с ценами, записью и заявками в Telegram.", "s_t": "Примеры сайтов", "s_l": "Нажми на вкладку и полистай сайт прямо здесь. Кнопки работают, заведения придуманы для примера.", "s1": "Кафе", "s2": "Барбершоп", "s3": "Стоматология", "c1": "Меню с вкладками и ценами, бронирование столика.", "c2": "Прайс, мастера и онлайн-запись по времени.", "c3": "Услуги с ценами, шаги лечения, вопросы и запись на приём.", "s_f": "Открыть на весь экран", "s_x": "Закрыть", "s_o": "Хочу такой сайт", "a_t": "Почему со мной удобно", "a_l": "Меня зовут Никита, я дизайнер из Самара. Работаю сам, без посредников — поэтому быстро, честно по цене и всегда на связи.", "a1t": "Отвечаю в течение часа", "a1": "В Telegram или по телефону — без ботов и автоответчиков.", "a2t": "Цена — до начала работы", "a2": "Называю стоимость сразу, никаких доплат в конце.", "a3t": "Правки бесплатно", "a3": "Дорабатываю, пока результат не понравится, в рамках задачи.", "a4t": "Можно встретиться лично", "a4": "Для сайтов приезжаю, показываю примеры и обсуждаем всё на месте."}, "uk": {"w_t": "Що я роблю", "w_l": "Допомагаю бізнесу й блогерам виглядати так, щоб їм писали й у них купували. Усе роблю сам — від ідеї до готового файлу чи сайту.", "w1t": "Обкладинки для відео", "w1": "Яскраві превʼю для YouTube, TikTok і Reels. З першого погляду зрозуміло, про що ролик.", "w2t": "Фото для оголошень", "w2": "Прибираю фон і ставлю ціну й розмір прямо на фото. Товар виділяється у стрічці OLX, Шафи й Prom.", "w3t": "Банери", "w3": "Шапки для каналів і магазинів, реклама й акції під будь-який розмір.", "w4t": "Сайти", "w4": "Прості й зрозумілі сайти для кафе, салонів і магазинів: з цінами, записом і заявками в Telegram.", "s_t": "Приклади сайтів", "s_l": "Натисни на вкладку й погортай сайт просто тут. Кнопки працюють, заклади вигадані для прикладу.", "s1": "Кафе", "s2": "Барбершоп", "s3": "Стоматологія", "c1": "Меню з вкладками й цінами, бронювання столика.", "c2": "Прайс, майстри й онлайн-запис за часом.", "c3": "Послуги з цінами, етапи лікування, питання й запис на прийом.", "s_f": "Відкрити на весь екран", "s_x": "Закрити", "s_o": "Хочу такий сайт", "a_t": "Чому зі мною зручно", "a_l": "Мене звати Нікіта, я дизайнер із Самара. Працюю сам, без посередників — тому швидко, чесно за ціною й завжди на звʼязку.", "a1t": "Відповідаю протягом години", "a1": "У Telegram або телефоном — без ботів і автовідповідачів.", "a2t": "Ціна — до початку роботи", "a2": "Називаю вартість одразу, жодних доплат наприкінці.", "a3t": "Правки безкоштовно", "a3": "Доопрацьовую, доки результат не сподобається, у межах завдання.", "a4t": "Можна зустрітися особисто", "a4": "Для сайтів приїжджаю, показую приклади й обговорюємо все на місці."}, "en": {"w_t": "What I do", "w_l": "I help businesses and creators look the way that makes people message and buy. I do everything myself, from the idea to the finished file or website.", "w1t": "Video thumbnails", "w1": "Bold thumbnails for YouTube, TikTok and Reels. You get what the video is about at a glance.", "w2t": "Listing photos", "w2": "I clean the background and put price and size right on the photo. The item stands out on OLX, Shafa and Prom.", "w3t": "Banners", "w3": "Channel and shop headers, ads and promos in any size.", "w4t": "Websites", "w4": "Simple, clear websites for cafés, salons and shops, with prices, booking and requests to Telegram.", "s_t": "Website examples", "s_l": "Tap a tab and scroll the site right here. Buttons work; the businesses are made up for the example.", "s1": "Café", "s2": "Barbershop", "s3": "Dental clinic", "c1": "Menu with tabs and prices, table booking.", "c2": "Prices, barbers and online booking by time slot.", "c3": "Services with prices, treatment steps, FAQ and appointment form.", "s_f": "Open full screen", "s_x": "Close", "s_o": "I want a site like this", "a_t": "Why it is easy to work with me", "a_l": "My name is Nikita, I am a designer from Samar. I work on my own, no middlemen, so it is fast, fairly priced and I am always in touch.", "a1t": "Reply within an hour", "a1": "On Telegram or by phone, no bots or auto-replies.", "a2t": "Price before work starts", "a2": "I name the cost up front, no extra charges at the end.", "a3t": "Free revisions", "a3": "I refine it until you like the result, within the task.", "a4t": "We can meet in person", "a4": "For websites I come over, show examples and we discuss everything on the spot."}};
+const tpl=document.getElementById('v7-sec');const hero=document.querySelector('.hero');
+if(tpl&&hero){hero.after(tpl.content.cloneNode(true))}
+const order=['what','ba','sites','services','about','how','order'];let ref=hero;
+order.forEach(id=>{const el=document.getElementById(id);if(el&&ref){ref.after(el);ref=el}});
+const URL={cafe:'lypa-cafe.com.ua',barber:'brytva-barber.com.ua',dental:'posmishka-dent.com.ua'},CAP={cafe:'c1',barber:'c2',dental:'c3'};
+const fr=document.querySelector('.v7f'),url=document.querySelector('.v7url'),cap=document.querySelector('.v7c1');let cur='cafe';
+const src=d=>{const t=document.getElementById('v7-'+d);return t?t.innerHTML:''};
+const show=d=>{cur=d;fr.srcdoc=src(d);url.textContent=URL[d];cap.dataset.v7=CAP[d];document.querySelectorAll('.v7tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.d===d));tr(L)};
+document.querySelectorAll('.v7tabs button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.d)));
+let dlg=null;document.querySelector('.v7full').addEventListener('click',()=>{if(!dlg){dlg=document.createElement('dialog');dlg.className='v7dlg';dlg.innerHTML='<button class="v7x" type="button" data-v7="s_x"></button><iframe title="Пример сайта"></iframe>';document.body.appendChild(dlg);dlg.querySelector('.v7x').addEventListener('click',()=>dlg.close());tr(L)}dlg.querySelector('iframe').srcdoc=src(cur);dlg.showModal()});
+document.querySelectorAll('#sites a[data-pick]').forEach(a=>a.addEventListener('click',()=>{const o=document.querySelector('.ob-opt[data-s="site"]');if(o&&o.getAttribute('aria-checked')!=='true')o.click()}));
+let L='ru';const tr=l=>{L=T[l]?l:'ru';const d=T[L];document.querySelectorAll('[data-v7]').forEach(e=>{const s=d[e.dataset.v7];if(s)e.textContent=s})};
+document.querySelectorAll('.lang button[data-lang]').forEach(b=>b.addEventListener('click',()=>setTimeout(()=>tr(b.dataset.lang),0)));
+const go=()=>{const c=document.querySelector('.lang button[aria-pressed=true]');tr(c?c.dataset.lang:'ru')};
+let seen=false;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!seen){seen=true;show('cafe');io.disconnect()}},{rootMargin:'400px'});const ss=document.getElementById('sites');if(ss)io.observe(ss);
+go();setTimeout(go,80);
+}
+</script>
 </body>
 </html>
